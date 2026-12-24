@@ -27,7 +27,7 @@
         <div class="main-card shadow text-center">
             <div class="row mb-4">
                 <div class="col-md-4">
-                    <h5><i class="fab fa-bitcoin text-warning"></i> BTC Price Ticker</h5>
+                    <h1 class="h5"><i class="fab fa-bitcoin text-warning"></i> BTC Price Ticker</h1>
                     <h2 id="priceHolder" class="my-3">$0.00</h2>
                 </div>
                 <div class="col-md-6">
@@ -71,7 +71,7 @@
                             <div class="text-left lowPrice"><strong>MIN:</strong> <span id="minVal">N/A</span></div>
                         </div>
                         <div class="col">
-                            <div class="text-right"><strong>24h Change:</strong> <span id="percentageChange">0%</span></div>
+                            <div class="text-right"><strong>Change since start:</strong> <span id="percentageChange">0%</span></div>
                             <div class="text-right highPrice"><strong>MAX:</strong> <span id="maxVal">N/A</span></div>
                         </div>
                     </div>
@@ -81,7 +81,14 @@
 
 
 
-            <div class="mt-4 small text-secondary">
+            <section class="about mt-4 small text-start">
+                <h2 class="h6 text-light">About this ticker</h2>
+                <p>BTC Price Ticker shows the live Bitcoin price, updated with every trade. Prices stream into your browser from the public WebSocket feeds of Binance (BTC/USDT) and Bitstamp (BTC/USD); choose the exchange from the menu.</p>
+                <p>The table lists the latest trades by amount, price and value: buys in green, sells in red. Volume, change, minimum and maximum start counting on your first visit, are saved in this browser and restart when you switch exchange.</p>
+                <p>No account, nothing stored on a server. The code is open source and can run a small Bitcoin price display, such as a Raspberry Pi screen.</p>
+            </section>
+
+            <div class="credits mt-4 small">
                 Made with ❤️ by <strong>jambtc</strong><br>
                 <a href="https://github.com/jambtc/btc-price-ticker" target="_blank" class="text-light">
                     <i class="fa fa-github"></i> Source Code
